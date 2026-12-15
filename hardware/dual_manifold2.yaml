@@ -10,6 +10,9 @@ recording_indicator_pin: 36
 # any of the disconnected outputs on one of the other manifolds (and closing the
 # corresponding NO valve).
 co2_pin: 53
+# Set False to not reserve one of those disconnected "dummy" outputs for CO2. Total flow
+# will then increase by the CO2 flow whenever CO2 is presented. (default: True)
+#compensate_co2_flow: False
 
 # TODO rewire both of my manifolds such that one of the db9 connectors uses 8
 # pins for valves (and maybe have balance be first/last pin on each?)
